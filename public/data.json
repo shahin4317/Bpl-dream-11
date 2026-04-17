@@ -1,0 +1,122 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2400000,
+    "playerImg": "https://i.ibb.co.com/JFRkvK93/images.webp"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 2100000,
+    "playerImg": "https://i.ibb.co.com/JRYk1cf4/Babar-Azam-1.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 88,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Left-arm orthodox spin",
+    "price": 1800000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicket-keeper Batsman",
+    "rating": 87,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1950000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 93,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm fast",
+    "price": 2200000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 90,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm leg-break googly",
+    "price": 1700000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 89,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 2050000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 1900000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 86,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm leg-break",
+    "price": 1750000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 84,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 1400000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Right-handed",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 2000000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  },
+  {
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playerType": "Batsman",
+    "rating": 83,
+    "battingStyle": "Left-handed",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1300000,
+    "playerImg": "https://i.ibb.co.com/Qv83dcTK/shakib-al-hasan-X-file.webp"
+  }
+]

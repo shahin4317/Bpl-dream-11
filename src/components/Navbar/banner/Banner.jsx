@@ -4,7 +4,7 @@ import bannermain from '../../../assets/banner-main.png';
 
 const Banner = () => {
     return (
-        <div className='mx-5'>
+        <div className='container mx-auto'>
             <div className="relative mx-auto overflow-hidden bg-black rounded-xl">
 
                 {/* Background Image */}
@@ -27,7 +27,7 @@ const Banner = () => {
                         Beyond Boundaries Beyond Limits
                     </p>
 
-                    <button className="mt-4 bg-lime-400 text-black px-5 py-2 rounded-lg font-semibold hover:bg-amber-700">
+                    <button className="mt-4 bg-[#E7FE29] text-black px-5 py-2 rounded-lg font-semibold hover:bg-amber-700">
                         Claim Free Credit
                     </button>
 
